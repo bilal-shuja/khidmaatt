@@ -1,0 +1,25 @@
+
+.repair-category-card{
+    top:50% !important;
+    z-index: 10;
+}
+
+@media screen and (max-width: 767px) {
+    .repair-product-container{
+        margin-bottom: 2em;
+    }
+    .repair-my-product{
+        min-width: 19.5em !important;
+       margin-left: -3em;
+    }
+    .repair-category-card {
+        top: 33.6% !important;
+        left: 50%;
+        bottom: 0; 
+        transform: translateX(-50%); 
+    }
+
+  }
+
+
+  
