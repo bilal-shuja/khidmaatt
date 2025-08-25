@@ -1,4 +1,4 @@
- export const iphone_model = [
+export const iphone_model = [
   { "id": 1, "iphone_model": "iPhone 16 Pro Max Repair" },
   { "id": 2, "iphone_model": "iPhone 16 Pro Repair" },
   { "id": 3, "iphone_model": "iPhone 16 Plus Repair" },
@@ -110,8 +110,7 @@ export const samsung_mobile = [
   { "id": 70, "samsung_mobile": "Samsung Galaxy Note 8 Repair" }
 ]
 
-
-export const huawei_mobile =  [
+export const huawei_mobile = [
   { "id": 1, "huawei": "HUAWEI nova 12 SE" },
   { "id": 2, "huawei": "HUAWEI nova 11" },
   { "id": 3, "huawei": "HUAWEI nova Y72" },

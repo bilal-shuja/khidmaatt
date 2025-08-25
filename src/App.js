@@ -4,6 +4,7 @@ import About from './components/About';
 import Footer from './components/Layout/Footer';
 import Navbar from './components/Layout/Navbar';
 import ContactUs from './components/ContactUs';
+
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { FloatingWhatsApp } from 'react-floating-whatsapp'
 

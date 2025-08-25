@@ -1,10 +1,11 @@
-export const TvRepair = [
-     { "id": 1, "tv_repair": "Apple TV Repair" },
-  { "id": 2, "tv_repair": "Philips TV Repair" }
-]
+export const tvBrands = [
+  { id: 1, name: "Sony" },
+  { id: 2, name: "Samsung" },
+  { id: 3, name: "LG" },
+];
 
-export const AppleRepairModels = [
-      { "id": 1, "apple_repair_model": "Apple TV 4K 3rd gen Repair" },
-  { "id": 2, "apple_repair_model": "Apple TV 4K Repair" },
-  { "id": 3, "apple_repair_model": "Apple TV HD Repair" }
-]
+export const tvModels = [
+  { id: 1, name: "Sony Bravia" },
+  { id: 2, name: "Samsung QLED" },
+  { id: 3, name: "LG OLED" },
+];

@@ -1,7 +1,9 @@
-export const ipodRepairModel = [
-         { "id": 1, "iPod_repair_model": "iPod Touch 7th Gen Repair" },
-  { "id": 2, "iPod_repair_model": "iPod Touch 6th Gen Repair" },
+export const ipodBrands = [
+  { id: 1, name: "Apple" }
+];
 
-]
-
-
+export const ipodModels = [
+  { id: 1, name: "iPod Classic" },
+  { id: 2, name: "iPod Nano" },
+  { id: 3, name: "iPod Touch" },
+];

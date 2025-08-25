@@ -1,5 +1,5 @@
 export const LaptopDesktopBrands = [
-      { "id": 1, "laptop_desk_brands": "Huawei Laptop Repair" },
+  { "id": 1, "laptop_desk_brands": "Huawei Laptop Repair" },
   { "id": 2, "laptop_desk_brands": "Microsoft Laptop Repair" },
   { "id": 3, "laptop_desk_brands": "HP Desktop Repair" },
   { "id": 4, "laptop_desk_brands": "HP Desktop (All In One) Repair" },
@@ -16,9 +16,8 @@ export const LaptopDesktopBrands = [
   { "id": 15, "laptop_desk_brands": "Company Information" },
 ]
 
-
-export const huaweiLaptopModels =[
-      {
+export const huaweiLaptopModels = [
+  {
     "id": 1,
     "huaweiLaptops": "MateBook D 14"
   },
@@ -55,7 +54,7 @@ export const huaweiLaptopModels =[
 
 export const microsoftLaptopModels = [
 
-     {
+  {
     "id": 1,
     "microsoftLaptopModels": "Surface Laptop Studio 2 Repair"
   },
@@ -105,8 +104,8 @@ export const microsoftLaptopModels = [
   }
 ]
 
-export const  HpDesktopModels = [
-{
+export const HpDesktopModels = [
+  {
     "id": 1,
     "hp_desktop_models": "HP Touchsmart AIO Repair"
   },
@@ -145,7 +144,7 @@ export const  HpDesktopModels = [
 ]
 
 export const HpAllInOneDesktopModels = [
-      {
+  {
     "id": 1,
     "hp_desktop_all_In_one_models": "HP Touchsmart AIO Repair"
   },
@@ -172,8 +171,8 @@ export const HpAllInOneDesktopModels = [
 
 ]
 
-export const  HpLaptopModels = [
-     {
+export const HpLaptopModels = [
+  {
     "id": 1,
     "hap_laptop_models": "HP VICTUS series Repair"
   },
@@ -231,8 +230,8 @@ export const  HpLaptopModels = [
   }
 ]
 
-export const  LenovoAllInOneModels = [
-     { "id": 1, "Lenovo_all_in_one_models": "IdeaCentre 3 series repair" },
+export const LenovoAllInOneModels = [
+  { "id": 1, "Lenovo_all_in_one_models": "IdeaCentre 3 series repair" },
   { "id": 2, "Lenovo_all_in_one_models": "Legion T series Towers Repair" },
   { "id": 3, "Lenovo_all_in_one_models": "IdeaCentre Yoga A Series Repair" },
   { "id": 4, "Lenovo_all_in_one_models": "IdeaCentre 500 Series Repair" },
@@ -251,7 +250,7 @@ export const  LenovoAllInOneModels = [
 ]
 
 export const LenovoLaptopModels = [
-     { "id": 1, "lenovo_laptop_models": "Lenovo LOQ series Repair" },
+  { "id": 1, "lenovo_laptop_models": "Lenovo LOQ series Repair" },
   { "id": 2, "lenovo_laptop_models": "Lenovo IdeaPad Flex Series Repair" },
   { "id": 3, "lenovo_laptop_models": "Lenovo Slim Series Repair" },
   { "id": 4, "lenovo_laptop_models": "Lenovo Slim Pro Series Repair" },
@@ -289,7 +288,7 @@ export const LenovoLaptopModels = [
 ]
 
 export const AsusLaptopModels = [
-     { "id": 1, "asusLaptopModel": "ASUS Vivobook S 15 OLED BAPE Repair" },
+  { "id": 1, "asusLaptopModel": "ASUS Vivobook S 15 OLED BAPE Repair" },
   { "id": 2, "asusLaptopModel": "Asus Chromebook flip series Repair" },
   { "id": 3, "asusLaptopModel": "Asus Chromebook series Repair" },
   { "id": 4, "asusLaptopModel": "Asus Vivo Go Series Repair" },
@@ -319,7 +318,7 @@ export const AsusLaptopModels = [
 ]
 
 export const AsusDesktopModels = [
-    {
+  {
     "id": 1,
     "asus_desktop_repair": "ASUS Workstations Repair"
   },
@@ -343,14 +342,14 @@ export const AsusDesktopModels = [
 
 
 export const AsusMonitorsModels = [
-    {
-  "id": 1,
-    "asus_Monitor_model":"ASUS Monitors Repair"
-}
+  {
+    "id": 1,
+    "asus_Monitor_model": "ASUS Monitors Repair"
+  }
 ]
 
 export const AsusOP = [
-     {
+  {
     "id": 1,
     "asus_op_repair": "ASUS Adapters Repair"
   },
@@ -401,14 +400,14 @@ export const AsusOP = [
 ]
 
 export const AsusHandheld = [
-        {
-  "id": 1,
-    "asus_Handheld_model":"Asus ROG ALLY Repair"
-}
+  {
+    "id": 1,
+    "asus_Handheld_model": "Asus ROG ALLY Repair"
+  }
 ]
 
 export const AcerLaptopModels = [
-     {
+  {
     "id": 1,
     "acer_Laptop_model": "Acer TravelMate spin series Repair"
   },
@@ -463,8 +462,8 @@ export const AcerLaptopModels = [
 
 ]
 
-export const DellLaptopModels =[
-     {
+export const DellLaptopModels = [
+  {
     "id": 1,
     "dell_latop_model": "Dell G series Repair"
   },

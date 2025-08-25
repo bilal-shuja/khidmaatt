@@ -39,20 +39,9 @@ const repairMyProduct = [
     service: "ipod Repair",
     img: "https://www.dghelp.com/wp-content/uploads/2019/04/Repair_iPod_120x100.png",
   },
-  {
-    id: 8,
-    service: "ipod Repair",
-    img: "https://www.dghelp.com/wp-content/uploads/2019/04/Repair_iPod_120x100.png",
-  },
 
   {
     id: 9,
-    service: "ipod Repair",
-    img: "https://www.dghelp.com/wp-content/uploads/2019/04/Repair_iPod_120x100.png",
-  },
-
-  {
-    id: 8,
     service: "HUAWEI FreeClip",
     img: "https://www.dghelp.com/wp-content/uploads/2024/11/image-4.png",
   },

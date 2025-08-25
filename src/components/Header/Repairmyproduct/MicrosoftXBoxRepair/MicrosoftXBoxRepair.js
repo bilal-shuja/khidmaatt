@@ -1,6 +1,9 @@
-export const microsoftXBoxRepair = [
-      { "id": 1, "microsoftXboxModels": "X box 360 S Console Slim Repair" },
-  { "id": 2, "microsoftXboxModels": "X box One S Repair" },
-  { "id": 3, "microsoftXboxModels": "X box One Console Repair" },
-  { "id": 4, "microsoftXboxModels": "X box One X Repair" }
-]
+export const microsoftXboxBrands = [
+  { id: 1, name: "Microsoft" }
+];
+
+export const microsoftXboxModels = [
+  { id: 1, name: "Xbox One" },
+  { id: 2, name: "Xbox Series S" },
+  { id: 3, name: "Xbox Series X" },
+];

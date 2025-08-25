@@ -1,6 +1,11 @@
-export const Microwaveoven = [
-      { "id": 1, "microwaveoven_model": "ZANUSSI Oven Repair" },
-  { "id": 2, "microwaveoven_model": "SMEG Oven Repair" },
-  { "id": 3, "microwaveoven_model": "Whirlpool Microwave Oven Repair" },
-  { "id": 4, "microwaveoven_model": "SIEMENS Oven Repair" }
-]
+export const microwaveOvenBrands = [
+  { id: 1, name: "Panasonic" },
+  { id: 2, name: "LG" },
+  { id: 3, name: "Samsung" },
+];
+
+export const microwaveOvenModels = [
+  { id: 1, name: "Panasonic Inverter" },
+  { id: 2, name: "LG Smart Inverter" },
+  { id: 3, name: "Samsung Convection Oven" },
+];

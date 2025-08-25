@@ -1,6 +1,6 @@
 export const wearableRepair = [
 
-     { "id": 1, "wearable_repair": "Apple Watch Repair" },
+  { "id": 1, "wearable_repair": "Apple Watch Repair" },
   { "id": 2, "wearable_repair": "Samsung Gear Repair" },
   { "id": 3, "wearable_repair": "Huawei Watch Repair" },
   { "id": 4, "wearable_repair": "Beats Accessories" }
@@ -8,7 +8,7 @@ export const wearableRepair = [
 ]
 
 export const appleWatchModels = [
-     { "id": 1, "apple_watch_model": "Apple Watch Ultra2 Repair" },
+  { "id": 1, "apple_watch_model": "Apple Watch Ultra2 Repair" },
   { "id": 2, "apple_watch_model": "Apple Watch Series 9 Repair" },
   { "id": 3, "apple_watch_model": "Apple Watch SE 2nd gen Repair" },
   { "id": 4, "apple_watch_model": "Apple Watch Ultra" },
@@ -23,7 +23,7 @@ export const appleWatchModels = [
 ]
 
 export const samsungWatchModels = [
-     { "id": 1, "samsung_watch_model": "Galaxy Watch 6 Repair" },
+  { "id": 1, "samsung_watch_model": "Galaxy Watch 6 Repair" },
   { "id": 2, "samsung_watch_model": "Galaxy Watch 5 Repair" },
   { "id": 3, "samsung_watch_model": "Galaxy Watch 4 Repair" },
   { "id": 4, "samsung_watch_model": "Galaxy Watch 3 Repair" },
@@ -41,7 +41,7 @@ export const samsungWatchModels = [
 ]
 
 export const huaweiWatchModels = [
-     { "id": 1, "huawei_watch_model": "Health and Kids Watch" },
+  { "id": 1, "huawei_watch_model": "Health and Kids Watch" },
   { "id": 2, "huawei_watch_model": "WATCH FIT Series" },
   { "id": 3, "huawei_watch_model": "WATCH Series" },
   { "id": 4, "huawei_watch_model": "WATCH GT Series" },
@@ -53,7 +53,7 @@ export const huaweiWatchModels = [
 
 
 export const beatsWatchModels = [
-      { "id": 1, "beats_accessories_model": "Beats Pill Plus Repair" },
+  { "id": 1, "beats_accessories_model": "Beats Pill Plus Repair" },
   { "id": 2, "beats_accessories_model": "urBeats³ with Lightning Connector Repair" },
   { "id": 3, "beats_accessories_model": "Powerbeats³ Wireless Repair" },
   { "id": 4, "beats_accessories_model": "Beats Studio³ Wireless" },
