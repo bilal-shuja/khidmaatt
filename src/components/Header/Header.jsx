@@ -1,9 +1,15 @@
 import { useState } from "react";
 import ProductServicesModal from "./Modal/ProductServicesModal";
+import InstallProductModal from "./Modal/InstallProductModal";
+import RecoverProductModal from "./Modal/RecoverProductModal";
+import BuyAccessoriesModal from "./Modal/BuyAccessoriesModal";
 
 const Header = () => {
   const [productServiceModal, setProductServiceModal] = useState(false);
   const [serviceType, setServiceType] = useState("");
+  const [installModal, setInstallModal] = useState(false);
+ const [recoverModal, setRecoverModal] = useState(false);
+ const [buyAccessoriesModal, setBuyAccessoriesModal] = useState(false);
   return (
     <>
       {/* Carousel Start */}
@@ -67,35 +73,33 @@ const Header = () => {
 
                 <hr />
 
-                <div
-                  class="d-flex justify-content-between"
-                  style={{ cursor: "pointer" }}
-                  onClick={() => {
-                    setProductServiceModal(true);
-                    setServiceType({
-                      serviceName: "Install My Product",
-                      icon: "fa-plug",
-                    });
-                  }}
-                >
-                  <div className=" text-black">
-                    <i className="fa-solid fa-plug align-self-center fs-3 me-4" />
-                    <span className="align-self-center fw-normal fs-5">
-                      {" "}
-                      Install My Product
-                    </span>
-                  </div>
-                  <hr />
-                  <i className="text-primary fa-solid fa-arrow-right align-self-center" />
-                </div>
-
-                <hr />
+           <div
+  className="d-flex justify-content-between"
+  style={{ cursor: "pointer" }}
+  onClick={() => {
+     setInstallModal(true); // open the modal
+    setServiceType({
+      serviceName: "Install My Product", 
+      icon: "fa-plug",
+    });
+  }}
+>
+  <div className="text-black">
+    <i className="fa-solid fa-plug align-self-center fs-3 me-4" />
+    <span className="align-self-center fw-normal fs-5">
+      Install My Product
+    </span>
+  </div>
+  <hr />
+  <i className="text-primary fa-solid fa-arrow-right align-self-center" />
+</div>
+ <hr />
 
                 <div
-                  class="d-flex justify-content-between"
+                  className="d-flex justify-content-between"
                   style={{ cursor: "pointer" }}
                   onClick={() => {
-                    setProductServiceModal(true);
+                    setBuyAccessoriesModal(true);
                     setServiceType({
                       serviceName: "Buy Accessories",
                       icon: "fa-cart-shopping",
@@ -116,10 +120,10 @@ const Header = () => {
                 <hr />
 
                 <div
-                  class="d-flex justify-content-between"
+                  className="d-flex justify-content-between"
                   style={{ cursor: "pointer" }}
                   onClick={() => {
-                    setProductServiceModal(true);
+                    setRecoverModal(true);
                     setServiceType({
                       serviceName: "Recover My Data",
                       icon: "fa-microchip",
@@ -227,6 +231,7 @@ const Header = () => {
           </button>
         </div>
       </div>
+      
       {/* Carousel End */}
       {productServiceModal && (
         <ProductServicesModal
@@ -235,6 +240,32 @@ const Header = () => {
           serviceType={serviceType}
         />
       )}
+
+{installModal && (
+  <InstallProductModal
+    installModal={installModal}
+    setInstallModal={setInstallModal}
+      serviceType={serviceType}
+  />
+)}
+
+{recoverModal&& (
+  <RecoverProductModal
+  recoverModal= {recoverModal}
+  setRecoverModal = {setRecoverModal}
+    serviceType={serviceType}
+  />
+)}
+
+{buyAccessoriesModal && (
+  <BuyAccessoriesModal
+    buyAccessoriesModal={buyAccessoriesModal}
+    setBuyAccessoriesModal={setBuyAccessoriesModal}
+    serviceType={serviceType}
+  />
+)}
+
+
     </>
   );
 };

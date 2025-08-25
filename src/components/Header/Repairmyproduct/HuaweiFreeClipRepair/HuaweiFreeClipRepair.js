@@ -1,15 +1,8 @@
-export const HuaweiFreeClipModels = 
-    [
-  { "id": 1, "HuaweiFreeClipModel": "HUAWEI FreeBuds 5" },
-  { "id": 2, "HuaweiFreeClipModel": "HUAWEI FreeBuds 4E" },
-  { "id": 3, "HuaweiFreeClipModel": "HUAWEI FreeBuds Pro 3" },
-  { "id": 4, "HuaweiFreeClipModel": "HUAWEI FreeBuds Pro 2" }
-]
+export const huaweiFreeClipBrands = [
+  { id: 1, name: "Huawei" }
+];
 
-
-
-
-
-
-
-
+export const huaweiFreeClipModels = [
+  { id: 1, name: "Huawei FreeClip Pro" },
+  { id: 2, name: "Huawei FreeClip Lite" },
+];
